@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import logoImg from "./assets/logo.png";
 
 interface SimCard {
   id: number;
@@ -498,7 +499,7 @@ export default function App() {
       <div className="sticky top-0 z-40 bg-white/60 backdrop-blur-xl border-b border-white shadow-[0_4px_30px_rgba(0,0,0,0.03)] supports-[backdrop-filter]:bg-white/40">
         <div className="max-w-3xl mx-auto px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="flex items-center gap-3.5">
-            <img src="/logo.png" alt="SIM Tracker Logo" className="h-12 w-auto object-contain drop-shadow-sm" />
+            <img src={logoImg} alt="SIM Tracker Logo" className="h-12 w-auto object-contain drop-shadow-sm" />
             <div className="border-l border-slate-200 pl-3.5 py-1">
               <p className="text-slate-400 font-bold text-[10px] uppercase tracking-widest font-outfit">{today}</p>
             </div>
