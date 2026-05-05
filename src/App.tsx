@@ -498,15 +498,9 @@ export default function App() {
       <div className="sticky top-0 z-40 bg-white/60 backdrop-blur-xl border-b border-white shadow-[0_4px_30px_rgba(0,0,0,0.03)] supports-[backdrop-filter]:bg-white/40">
         <div className="max-w-3xl mx-auto px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="flex items-center gap-3.5">
-            <div className="bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 rounded-xl p-2.5 shadow-lg shadow-purple-500/20">
-              <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" strokeWidth={2.5} viewBox="0 0 24 24">
-                <rect x="5" y="2" width="14" height="20" rx="3" />
-                <path d="M12 18h.01" strokeLinecap="round" /><path d="M9 6h6" strokeLinecap="round" />
-              </svg>
-            </div>
-            <div>
-              <h1 className="text-slate-900 font-black text-xl leading-none font-outfit tracking-tight">SIM Tracker</h1>
-              <p className="text-slate-500 font-medium text-xs mt-1">{today}</p>
+            <img src="/logo.png" alt="SIM Tracker Logo" className="h-12 w-auto object-contain drop-shadow-sm" />
+            <div className="border-l border-slate-200 pl-3.5 py-1">
+              <p className="text-slate-400 font-bold text-[10px] uppercase tracking-widest font-outfit">{today}</p>
             </div>
           </div>
           {/* mini stat pills */}
